@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-14T13:55:23.057015+00:00",
-  "run_id": "49302438974",
+  "started_at": "2026-12-14T13:59:58.222844+00:00",
+  "run_id": "49303286139",
   "run_attempt": "1",
   "sha": "af27d7362fbe8af0c5fb38451ffb8e1315b5848c",
   "manifest_fingerprint": "48699cc04282921fb16758cd56a4f93a7c9def30671c294dd4e077ab66e485f6",
@@ -15,7 +15,7 @@
   "conflicts": 0,
   "verified": false,
   "errors": [
-    "google_credentials_missing_or_invalid"
+    "calendar_identity_or_access_mismatch"
   ],
   "changes": [],
   "planned": [],
