@@ -12,7 +12,7 @@ from .profiles import SKT225, Profile
 from .public_schedule import PUBLIC_FORMAT
 from .rules import apply_skt225_rules, is_practice, is_special_course, normalize_subject
 
-CALENDAR_ID = "f311eb844a8fcb81b18529a77e2ce85057a80d90d467bbe3b60b4202eb586da8@group.calendar.google.com"
+CALENDAR_ID = "d81dd330eebf6fbadc311443165c55f2df5bdfc6dca65a3c9f104bbf73a4597a@group.calendar.google.com"
 MOSCOW = ZoneInfo("Europe/Moscow")
 HORIZON = timedelta(days=14)
 FIELDS = ("managed_by", "source_id", "series_id", "week_id", "rules_version", "source_pdf_sha256")
